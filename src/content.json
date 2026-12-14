@@ -1,0 +1,178 @@
+{
+  "theme": "Music",
+  "question": "What are different ways to enjoy music?",
+  "answer": "We can listen to music, sing, dance, play instruments, or go to concerts.",
+  "slides": [
+    {
+      "id": 1,
+      "key": "cover",
+      "title": "Music",
+      "alt": "A girl in turquoise headphones dances as colorful notes swirl around her.",
+      "en": [
+        "Hello, everyone!",
+        "What are different ways to enjoy music?",
+        "Let’s see how this girl enjoys music."
+      ],
+      "ko": [
+        "안녕하세요, 여러분!",
+        "음악을 즐기는 방법에는 어떤 것들이 있을까요?",
+        "이 소녀가 어떻게 음악을 즐기는지 살펴봐요."
+      ],
+      "action": "친구들에게 손을 흔들어요. 질문할 때는 친구들을 바라보고, 마지막에 그림 속 소녀를 가리켜요.",
+      "cue": ["Hello, everyone!", "Ways to enjoy music?", "Look at this girl"],
+      "move": "인사하고 소녀를 가리켜요."
+    },
+    {
+      "id": 2,
+      "key": "listen",
+      "title": "Listen",
+      "line": "Soft music at bedtime",
+      "play": "Hear the music box",
+      "alt": "The girl rests under a starry quilt as a little music box plays beside her bed.",
+      "en": [
+        "Before bed, the girl listens to her music box.",
+        "The soft, slow music helps her relax and fall asleep."
+      ],
+      "ko": [
+        "자기 전에 소녀는 오르골 소리를 들어요.",
+        "잔잔하고 느린 음악을 들으면 마음이 편안해지고 잠이 들어요."
+      ],
+      "action": "오르골을 가리킨 뒤 두 손을 포개 볼에 대요. soft와 slow는 소리를 조금 낮추고 천천히 말해요.",
+      "cue": ["Before bed", "Soft, slow music", "Relax and fall asleep"],
+      "move": "두 손을 포개 볼에 대요."
+    },
+    {
+      "id": 3,
+      "key": "sing",
+      "title": "Sing",
+      "line": "Happy birthday to you!",
+      "play": "Sing along",
+      "alt": "The girl and her dad sing to Grandma beside a birthday cake with lit candles.",
+      "en": [
+        "It’s Grandma’s birthday!",
+        "The girl and her dad sing a song for her.",
+        "Grandma smiles when she hears their voices."
+      ],
+      "ko": [
+        "할머니의 생신이에요!",
+        "소녀와 아빠가 할머니를 위해 노래를 불러요.",
+        "두 사람의 목소리를 듣고 할머니가 미소 지으세요."
+      ],
+      "action": "케이크를 짚어요. 두 번째 문장 뒤에 생일 축하 노래를 한 소절 불러도 좋아요. 할머니를 보며 미소 지어요.",
+      "cue": ["Grandma’s birthday", "Sing with Dad", "Their voices make her smile"],
+      "move": "케이크를 짚고 미소 지어요."
+    },
+    {
+      "id": 4,
+      "key": "dance",
+      "title": "Dance",
+      "line": ["Sway slowly", "Jump and spin"],
+      "play": "Slow to fast",
+      "alt": "Three friends move together. One boy jumps and a girl in a red dress spins.",
+      "en": [
+        "When the music is slow, the friends sway from side to side.",
+        "As it gets faster, they jump and spin!"
+      ],
+      "ko": [
+        "음악이 느릴 때는 친구들이 몸을 좌우로 살랑살랑 흔들어요.",
+        "음악이 빨라지면 폴짝 뛰고 빙글빙글 돌아요!"
+      ],
+      "action": "어깨를 좌우로 느리게 흔들어요. 음악이 빨라지면 손가락 두 개로 폴짝 뛰고 빙글 도는 모습을 보여 줘요.",
+      "cue": ["Slow music", "Sway from side to side", "Faster? Jump and spin!"],
+      "move": "느리게 흔들다 손가락으로 폴짝!"
+    },
+    {
+      "id": 5,
+      "key": "play",
+      "title": "Play",
+      "line": ["Piano melody", "Drumbeat", "Together!"],
+      "play": "Hear both parts",
+      "alt": "The girl plays the piano while a friend taps a hand drum beside her.",
+      "en": [
+        "The girl plays a melody on the piano.",
+        "Her friend keeps a steady beat on his drum.",
+        "Can you hear both instruments together?"
+      ],
+      "ko": [
+        "소녀가 피아노로 멜로디를 연주해요.",
+        "친구는 북으로 일정한 박자를 맞춰요.",
+        "두 악기 소리가 함께 들리나요?"
+      ],
+      "action": "피아노와 북을 짚으며 두 문장을 말해요. 재생 버튼을 누르고 두 소리가 겹칠 때 마지막 질문을 해요.",
+      "cue": ["Piano plays the melody", "Drum keeps the beat", "Both instruments together"],
+      "move": "피아노를 치고 무릎을 두드려요."
+    },
+    {
+      "id": 6,
+      "key": "concert",
+      "title": "A concert",
+      "word": "Go to concerts",
+      "line": "Live music on stage",
+      "play": "Hear the strings",
+      "alt": "Children watch a violinist and a cellist perform on stage at a concert.",
+      "en": [
+        "At a concert, the children watch musicians play on stage.",
+        "When the music ends, they clap to say thank you.",
+        "Let’s clap, too!"
+      ],
+      "ko": [
+        "음악회에서 아이들은 무대 위 연주자들이 연주하는 모습을 봐요.",
+        "연주가 끝나면 감사의 뜻으로 박수를 쳐요.",
+        "우리도 함께 박수 쳐요!"
+      ],
+      "action": "무대를 가리키고 짧게 연주를 들어요. 연주가 끝난 뒤 친구들을 바라보며 함께 박수를 쳐요.",
+      "cue": ["Watch the musicians", "Clap to say thank you", "Let’s clap, too!"],
+      "move": "연주가 끝나면 다 같이 박수!"
+    },
+    {
+      "id": 7,
+      "key": "recap",
+      "title": "Alone or together",
+      "alt": "Five scenes show listening, singing, dancing, playing instruments and attending a concert.",
+      "en": [
+        "We can listen to music, sing, dance, play instruments, or go to concerts.",
+        "We can enjoy music alone or together!"
+      ],
+      "ko": [
+        "음악을 듣고, 노래하고, 춤추고, 악기를 연주하거나 음악회에 갈 수 있어요.",
+        "혼자서도, 함께할 때도 음악을 즐길 수 있어요."
+      ],
+      "action": "왼쪽부터 그림을 짚어 가며 다섯 가지 방법을 말해요. alone에서는 자신을, together에서는 친구들을 가리켜요.",
+      "cue": ["Listen, sing, dance", "Play, go to concerts", "Alone or together"],
+      "move": "나를 짚고 친구들에게 팔을 벌려요."
+    },
+    {
+      "id": 8,
+      "key": "bye",
+      "title": "Thank you!",
+      "line": "What’s your favorite way to enjoy music?",
+      "alt": "The girl waves goodbye with her headphones around her neck.",
+      "en": [
+        "What’s your favorite way to enjoy music?",
+        "Thank you for listening!"
+      ],
+      "ko": [
+        "여러분은 어떻게 음악을 즐기는 게 가장 좋나요?",
+        "제 발표를 들어 주셔서 감사합니다!"
+      ],
+      "action": "친구들을 바라보며 물어봐요. 친구의 대답을 잠깐 기다린 뒤 웃으며 손을 흔들어요.",
+      "cue": ["Your favorite way?", "Thank you for listening!"],
+      "move": "대답을 듣고 손을 흔들어요."
+    }
+  ],
+  "vocabulary": [
+    ["relax", "마음이 편안해지다"],
+    ["sway", "좌우로 살랑살랑 흔들다"],
+    ["melody", "흥얼거릴 수 있는 가락"],
+    ["steady beat", "일정하게 이어지는 박자"],
+    ["instrument", "피아노나 북 같은 악기"],
+    ["musician", "음악가, 연주자"]
+  ],
+  "questions": [
+    ["What are different ways to enjoy music?", "We can listen, sing, dance, play instruments, or go to concerts.", "음악을 듣고, 노래하고, 춤추고, 악기를 연주하거나 음악회에 갈 수 있어요."],
+    ["Why does the girl listen to soft music before bed?", "It helps her relax and fall asleep.", "마음이 편안해지고 잠이 잘 오기 때문이에요."],
+    ["What happens when the music gets faster?", "The friends jump and spin.", "친구들이 폴짝 뛰고 빙글빙글 돌아요."],
+    ["How do the two friends make music together?", "One plays the melody on the piano. The other keeps the beat on a drum.", "한 명은 피아노로 가락을 연주하고, 다른 한 명은 북으로 박자를 맞춰요."],
+    ["What’s your favorite way to enjoy music?", "I like singing because I can share a song with my family.", "가족과 함께 노래할 수 있어서 노래 부르기를 좋아해요. 자기 생각에 맞게 바꿔 말해요."]
+  ]
+}

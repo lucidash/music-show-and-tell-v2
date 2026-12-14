@@ -1,0 +1,63 @@
+# Music | Alone or together
+
+**Essential Question:** What are different ways to enjoy music?
+
+[발표 슬라이드](https://lucidash.github.io/music-show-and-tell-v2/) · [영·한 대본과 예상 질문](https://lucidash.github.io/music-show-and-tell-v2/script.html) · [인쇄용 큐 카드](https://lucidash.github.io/music-show-and-tell-v2/cards.html) · [영어 발표문](speech.txt)
+
+> We can listen to music, sing, dance, play instruments, or go to concerts.
+> We can enjoy music alone or together!
+
+음악을 즐기는 다섯 가지 방법을 일상 속 장면으로 설명합니다. 잠들기 전에 혼자 듣는 오르골부터 여러 사람이 함께 감상하는 음악회까지, 그림 속 소녀가 누구와 어떤 음악을 즐기는지 살펴봅니다.
+
+영어 유치원생이 그림을 보며 설명하는 **8장, 영어 152단어** 분량의 발표입니다. 짧은 시연을 포함해 약 2~3분을 예상하며, 말하기 속도와 음원 사용 횟수에 따라 달라집니다. 그림 속 가상의 이야기이므로 개인 경험이나 소품이 필요하지 않습니다.
+
+## 발표 순서
+
+| 장 | 장면 | 아이가 설명할 내용 |
+|---|---|---|
+| 1 | Music | 음악을 즐기는 방법에는 어떤 것들이 있을까요? |
+| 2 | Listen | 잠들기 전에 듣는 오르골 소리가 소녀의 마음을 편안하게 해 줘요. |
+| 3 | Sing | 소녀와 아빠가 생일 축하 노래를 부르면 할머니가 미소 지으세요. |
+| 4 | Dance | 느린 음악에 몸을 흔들던 친구들이 음악이 빨라지면 뛰고 돌아요. |
+| 5 | Play | 피아노가 가락을 연주하고 북이 일정한 박자를 맞춰요. |
+| 6 | A concert | 무대에서 연주하는 모습을 보고 박수로 고마움을 전해요. |
+| 7 | Alone or together | 음악을 즐기는 다섯 가지 방법을 돌아보며 혼자서도, 함께할 때도 즐겁다는 점을 이야기해요. |
+| 8 | Thank you! | 친구들은 어떻게 음악을 즐기는지 물어보고 인사해요. |
+
+## 소리로 보여 주기
+
+소리는 **재생 버튼 또는 P 키**를 누를 때만 나옵니다. 같은 버튼으로 멈출 수 있고, 다음 장으로 이동하면 자동으로 멈춥니다. 모든 예시를 재생하면 약 30초입니다. 시간이 짧으면 5장만 들려주세요.
+
+- **2장** 오르골처럼 작고 여린 소리를 들으며 잠자는 동작을 해요.
+- **3장** 색이 바뀌는 가사를 보며 생일 축하 노래 첫 소절을 부를 수 있어요. 가창은 선택 사항이며 152단어에 포함하지 않았습니다.
+- **4장** 같은 네 음이 두 배 빠르게 돌아와요. 몸짓도 천천히 흔들기에서 폴짝 뛰기로 바꿔요.
+- **5장** 피아노와 북의 역할을 먼저 설명해요. 재생하면 피아노만, 북만, 두 악기 함께 순으로 들려요. 소리에 맞춰 화면의 단어에 색이 들어옵니다.
+- **6장** 현악기 소리를 잠깐 듣고 마지막 음이 사라지면 친구들과 박수로 답해요.
+
+소리를 틀 수 없으면 그림과 동작으로 진행하세요. 5장 마지막 질문 대신 “Now they’re making music together!”라고 말하면 자연스럽습니다.
+
+## 연습과 인쇄
+
+[대본](script.html)은 영어 발표 문장과 한국어 뜻, 동작, 예상 질문 5개와 어휘를 담았습니다. 그림을 누르면 해당 장으로 이동합니다. [큐 카드](cards.html)는 앞 두 쪽에 네 장씩, 마지막 쪽에 한 장 요약표가 있습니다. **A4 세로, 배율 100%, 머리글 및 바닥글 끄기**로 인쇄하세요. 발표 화면은 인쇄 시 16:9 슬라이드 8장으로 나옵니다.
+
+## 조작과 오프라인 사용
+
+- 방향키, PageUp / PageDown, 화면 화살표, 좌우 스와이프로 한 장씩 이동합니다. Space는 다음 장으로 이동합니다. 버튼에 키보드 포커스가 있으면 그 버튼을 실행합니다.
+- 숫자 1~8은 해당 장, Home / End는 첫 장과 마지막 장으로 이동합니다. 전체 화면을 지원하는 브라우저에서는 F 키도 쓸 수 있습니다.
+- [5장 바로 보기](https://lucidash.github.io/music-show-and-tell-v2/#slide-5)처럼 주소 뒤에 `#slide-5`를 붙일 수 있습니다.
+- [전체 프로젝트 내려받기](https://github.com/lucidash/music-show-and-tell-v2/archive/refs/heads/main.zip) 후 압축을 풀고 `index.html`을 여세요. 폴더 구조를 유지하면 인터넷 연결이나 추가 설치 없이 사용할 수 있습니다.
+
+## 수정과 배포
+
+- `src/content.json`에 영어·한국어 문장, 핵심어, 동작, 큐 카드, 예상 질문을 함께 관리합니다.
+- `src/pages.mjs`와 같은 폴더의 CSS 및 JS에서 페이지와 조작 방식을 수정합니다.
+- `scripts/music.mjs`에서 다섯 음원을 합성하고 가사와 구간별 강조 시점을 정의합니다. 실제 악기 녹음이 아니라 장면별로 소리의 차이를 들어보는 예시입니다.
+- Node.js 22 이상에서 `npm run build`를 실행합니다. 대본·카드·그림·오디오의 대응과 로컬 참조를 검사하고 루트의 정적 파일 및 `dist/`를 만듭니다. 추가 패키지는 필요 없습니다.
+- 이 저장소의 GitHub Pages는 `main` 루트에서 배포합니다. 수정 후 빌드 결과를 함께 커밋하세요. `dist/`는 Git에서 제외합니다.
+
+## 버전과 자료
+
+- [첫 번째 버전](https://lucidash.github.io/music-show-and-tell/)은 한 곡과 참여 활동 중심입니다. 이 버전은 별도 저장소와 별도 주소를 사용합니다. [Getting Along with Others](https://github.com/lucidash/getting-along-with-others-show-and-tell)와 [Nature Watch](https://github.com/lucidash/nature-watch-show-and-tell)처럼 상황과 이유를 영어로 설명합니다.
+- 내장 ImageGen으로 제작한 그림 7장입니다. [그림별 생성 프롬프트](assets/prompts.json)에 캐릭터 참고 자료와 새 장면 설명을 기록했습니다.
+- 3장의 생일 축하 노래 첫 소절은 [Happy Birthday, NoteAtlas](https://www.noteatlas.org/piano/songs/happy-birthday/)의 조성 설명을 참고했습니다. 나머지는 발표를 위해 새로 만든 짧은 연주 예시입니다. 외부 녹음을 사용하지 않았습니다.
+- [Fredoka](https://fontsource.org/fonts/fredoka) 영문 글꼴은 [SIL Open Font License 1.1](assets/Fredoka-OFL.txt)로 배포합니다.
